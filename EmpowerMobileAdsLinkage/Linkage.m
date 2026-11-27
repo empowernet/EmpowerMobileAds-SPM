@@ -89,7 +89,7 @@ extern char EMAKeep80 __asm("_$s16EmpowerMobileAds13ScreenTrackerC06handleD4View
 extern char EMAKeep81 __asm("_$s16EmpowerMobileAds12SdkConstantsO15timestampStringSSyFZTf4d_n");
 extern char EMAKeep82 __asm("_$s16EmpowerMobileAds7SessionC08rewardedD0s5Int64VvpWvd");
 extern char EMAKeep83 __asm("_$s16EmpowerMobileAds14StorageManagerC10initialize4nameySS_tFZTf4nd_n");
-extern char EMAKeep84 __asm("_$sSo16UIViewControllerC16EmpowerMobileAdsE011findTopViewB04fromA2B_tFZ");
+extern char EMAKeep84 __asm("_$s16EmpowerMobileAds15DisplayWatchdogC4task33_98F46328C9B0B178312622B3DB0630C1LLScTyyts5NeverOGSgvpWvd");
 extern char EMAKeep85 __asm("_$s16EmpowerMobileAds5UsageV10CodingKeys33_327AE85C430EA83063468980B491B44ELLO8rawValueAFSgSS_tcfCTf4nd_n");
 extern char EMAKeep86 __asm("_$s16EmpowerMobileAds17VideoBannerLoaderC10imaAdErroryySo05IMAAdI0CF");
 extern char EMAKeep87 __asm("_$s16EmpowerMobileAds20VideoBannerSchedulerC02isE9Displayed33_12DEFE3A86972585BFF4E9FC501B3647LLSbvpWvd");
