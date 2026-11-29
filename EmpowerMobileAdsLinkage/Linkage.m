@@ -85,7 +85,7 @@ extern char EMAKeep76 __asm("_$s16EmpowerMobileAds15ReportPanelViewC10PillButton
 extern char EMAKeep77 __asm("_$s16EmpowerMobileAds17RewardedAdManagerC04loadD0yyF");
 extern char EMAKeep78 __asm("_$s16EmpowerMobileAds14RewardedLoaderMp");
 extern char EMAKeep79 __asm("_$s16EmpowerMobileAds19RewardedZoneManagerC013clearPreviousC033_290926DE035CCFD3FAEE4EC90D8E9542LLyyF");
-extern char EMAKeep80 __asm("_$s16EmpowerMobileAds13ScreenTrackerC06handleD4View33_63BAB07D30B9147C962464728721A15ELLyySo16UIViewControllerCF");
+extern char EMAKeep80 __asm("_$s16EmpowerMobileAds13ScreenTrackerC011trackManualD0yySSF");
 extern char EMAKeep81 __asm("_$s16EmpowerMobileAds12SdkConstantsO15timestampStringSSyFZTf4d_n");
 extern char EMAKeep82 __asm("_$s16EmpowerMobileAds7SessionC08rewardedD0s5Int64VvpWvd");
 extern char EMAKeep83 __asm("_$s16EmpowerMobileAds14StorageManagerC10initialize4nameySS_tFZTf4nd_n");
