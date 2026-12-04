@@ -84,22 +84,23 @@ extern char EMAKeep75 __asm("_$s16EmpowerMobileAds10ReportFlagO05shiftC033_F4BEF
 extern char EMAKeep76 __asm("_$s16EmpowerMobileAds15ReportPanelViewC10PillButton33_2442C0CE6D0698FA44F66AF594788FD0LLC13isHighlightedSbvgTo");
 extern char EMAKeep77 __asm("_$s16EmpowerMobileAds17RewardedAdManagerC04loadD0yyF");
 extern char EMAKeep78 __asm("_$s16EmpowerMobileAds14RewardedLoaderMp");
-extern char EMAKeep79 __asm("_$s16EmpowerMobileAds19RewardedZoneManagerC013clearPreviousC033_290926DE035CCFD3FAEE4EC90D8E9542LLyyF");
-extern char EMAKeep80 __asm("_$s16EmpowerMobileAds13ScreenTrackerC011trackManualD0yySSF");
-extern char EMAKeep81 __asm("_$s16EmpowerMobileAds12SdkConstantsO15timestampStringSSyFZTf4d_n");
-extern char EMAKeep82 __asm("_$s16EmpowerMobileAds7SessionC08rewardedD0s5Int64VvpWvd");
-extern char EMAKeep83 __asm("_$s16EmpowerMobileAds14StorageManagerC10initialize4nameySS_tFZTf4nd_n");
-extern char EMAKeep84 __asm("_$s16EmpowerMobileAds15DisplayWatchdogC4task33_98F46328C9B0B178312622B3DB0630C1LLScTyyts5NeverOGSgvpWvd");
-extern char EMAKeep85 __asm("_$s16EmpowerMobileAds5UsageV10CodingKeys33_327AE85C430EA83063468980B491B44ELLO8rawValueAFSgSS_tcfCTf4nd_n");
-extern char EMAKeep86 __asm("_$s16EmpowerMobileAds17VideoBannerLoaderC10imaAdErroryySo05IMAAdI0CF");
-extern char EMAKeep87 __asm("_$s16EmpowerMobileAds20VideoBannerSchedulerC02isE9Displayed33_12DEFE3A86972585BFF4E9FC501B3647LLSbvpWvd");
-extern char EMAKeep88 __asm("_$s16EmpowerMobileAds31ViewControllerLifecycleDelegateMp");
-extern char EMAKeep89 __asm("_$s16EmpowerMobileAds18VirgulBannerLoaderC12loadDelegate33_FB1FA5C3BB73EF006F1482E6FE1D282ALLAA0e4LoadH0_pSgvpWvd");
-extern char EMAKeep90 __asm("_$s16EmpowerMobileAds18VirgulFullScreenAdC11dismissHost33_CF16A232C9DFFEC4449B226E3256C2FELLyyF");
-extern char EMAKeep91 __asm("_$s16EmpowerMobileAds24VirgulInterstitialLoaderC15virgulAdDidFailyySSF");
-extern char EMAKeep92 __asm("_$s16EmpowerMobileAds20VirgulRewardedLoaderC13rewardedModel33_D6B311D8B1BE334B5BA71AAFD826536CLLAA0e2AdH0CvpWvd");
-extern char EMAKeep93 __asm("_$s16EmpowerMobileAds7WeakBoxC5valuexSgvpWvd");
-extern char EMAKeep94 __asm("_$s16EmpowerMobileAds12ZoneRegistryO7resolve4host4unitAA11BaseAdModelCSgAH_AA0aJ4UnitVtFZTf4nnd_n");
+extern char EMAKeep79 __asm("_$s16EmpowerMobileAds16RewardedSSVStoreO10customData7forZoneSSSgSS_tFZTf4nd_n");
+extern char EMAKeep80 __asm("_$s16EmpowerMobileAds19RewardedZoneManagerC013clearPreviousC033_290926DE035CCFD3FAEE4EC90D8E9542LLyyF");
+extern char EMAKeep81 __asm("_$s16EmpowerMobileAds13ScreenTrackerC011trackManualD0yySSF");
+extern char EMAKeep82 __asm("_$s16EmpowerMobileAds12SdkConstantsO15timestampStringSSyFZTf4d_n");
+extern char EMAKeep83 __asm("_$s16EmpowerMobileAds7SessionC08rewardedD0s5Int64VvpWvd");
+extern char EMAKeep84 __asm("_$s16EmpowerMobileAds14StorageManagerC10initialize4nameySS_tFZTf4nd_n");
+extern char EMAKeep85 __asm("_$s16EmpowerMobileAds15DisplayWatchdogC4task33_98F46328C9B0B178312622B3DB0630C1LLScTyyts5NeverOGSgvpWvd");
+extern char EMAKeep86 __asm("_$s16EmpowerMobileAds5UsageV10CodingKeys33_327AE85C430EA83063468980B491B44ELLO8rawValueAFSgSS_tcfCTf4nd_n");
+extern char EMAKeep87 __asm("_$s16EmpowerMobileAds17VideoBannerLoaderC10imaAdErroryySo05IMAAdI0CF");
+extern char EMAKeep88 __asm("_$s16EmpowerMobileAds20VideoBannerSchedulerC02isE9Displayed33_12DEFE3A86972585BFF4E9FC501B3647LLSbvpWvd");
+extern char EMAKeep89 __asm("_$s16EmpowerMobileAds31ViewControllerLifecycleDelegateMp");
+extern char EMAKeep90 __asm("_$s16EmpowerMobileAds18VirgulBannerLoaderC12loadDelegate33_FB1FA5C3BB73EF006F1482E6FE1D282ALLAA0e4LoadH0_pSgvpWvd");
+extern char EMAKeep91 __asm("_$s16EmpowerMobileAds18VirgulFullScreenAdC11dismissHost33_CF16A232C9DFFEC4449B226E3256C2FELLyyF");
+extern char EMAKeep92 __asm("_$s16EmpowerMobileAds24VirgulInterstitialLoaderC15virgulAdDidFailyySSF");
+extern char EMAKeep93 __asm("_$s16EmpowerMobileAds20VirgulRewardedLoaderC13rewardedModel33_D6B311D8B1BE334B5BA71AAFD826536CLLAA0e2AdH0CvpWvd");
+extern char EMAKeep94 __asm("_$s16EmpowerMobileAds7WeakBoxC5valuexSgvpWvd");
+extern char EMAKeep95 __asm("_$s16EmpowerMobileAds12ZoneRegistryO7resolve4host4unitAA11BaseAdModelCSgAH_AA0aJ4UnitVtFZTf4nnd_n");
 __attribute__((used)) static const void *const EMAKeep[] = {
     &EMAKeep0,
     &EMAKeep1,
@@ -196,4 +197,5 @@ __attribute__((used)) static const void *const EMAKeep[] = {
     &EMAKeep92,
     &EMAKeep93,
     &EMAKeep94,
+    &EMAKeep95,
 };
