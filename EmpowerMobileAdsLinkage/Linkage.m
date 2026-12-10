@@ -34,7 +34,7 @@ extern char EMAKeep25 __asm("_$s16EmpowerMobileAds11FirstAnswer33_98662153BD97EC
 extern char EMAKeep26 __asm("_$s16EmpowerMobileAds12DebugManagerC11printAlways_8logLevelySS_AA03LogI0OtFZTf4nnd_n");
 extern char EMAKeep27 __asm("_$s16EmpowerMobileAds10DeviceUtilO03getD2IdSSSgyFZTf4d_n");
 extern char EMAKeep28 __asm("_$s16EmpowerMobileAds13EMAAdObserver_pMF");
-extern char EMAKeep29 __asm("_$s16EmpowerMobileAds19EMAAdRequestBuilderC010buildAdMobE016customParametersSo10GADRequestCSSSg_tFZTf4nd_n");
+extern char EMAKeep29 __asm("_$s16EmpowerMobileAds17EMATargetingRulesO10normalizedySaySSGAEFZTf4nd_n");
 extern char EMAKeep30 __asm("_$s16EmpowerMobileAds11EMAAdFormatO12interstitialyA2CmFWC");
 extern char EMAKeep31 __asm("_$s16EmpowerMobileAds15EMAAdStatusTypeO8rawValueACSgSi_tcfC");
 extern char EMAKeep32 __asm("_$s16EmpowerMobileAds14EMAPrivacyModeO15nonPersonalizedyA2CmFWC");
